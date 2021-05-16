@@ -6,7 +6,7 @@
 
 `Character XP` Input any XP value and yours will be changed to match
 
-`Take No Damage` Receve no damage
+`Take No Damage` Receive no damage
 
 `Deal No Damage` Deal no damage
 
